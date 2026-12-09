@@ -5,7 +5,7 @@
   "description": "Minimal web proxy (no dependencies)",
   "main": "proxy-server.js",
   "scripts": {
-    "start": "node proxy-server.js"
+    "start": "node index.js"
   },
   "engines": {
     "node": ">=18"
